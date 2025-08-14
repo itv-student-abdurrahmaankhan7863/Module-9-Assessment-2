@@ -1,0 +1,56 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: #264653;
+  color: ghostwhite;
+}
+
+#local {
+  width: 100%;
+  background-color: ;
+  padding: 15px 0;
+  margin: 0;
+
+  font-size: 1.5rem;
+  color: ghostwhite;
+  text-align: center;
+}
+
+#cities {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#cities td {
+  border: 1px solid #dedede;
+  padding: 8px;
+}
+
+table tr:hover {
+  background-color: rgba(255, 255, 255, 0.05); /* subtle light overlay */
+  transition: background-color 0.2s ease; /* smooth fade */
+  cursor: pointer; /* optional, makes it feel interactive */
+}
+
+#cities tr:nth-child(even) {
+  background-color: #2a9d8f;
+}
+
+.col1 {
+  width: 10%;
+}
+
+col2 {
+  width: 45%;
+}
+
+img {
+  -moz-transition: -moz-transform 0.3s ease-in;
+  -webkit-transition: -webkit-transform 0.3s ease-in;
+  -o-transition: -o-transform 0.3s ease-in;
+}
+
+img:hover {
+  -moz-transform: scale(1.3);
+  -webkit-transform: scale(1.3);
+  -o-transform: scale(1.3);
+}
